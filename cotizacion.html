@@ -1,0 +1,15 @@
+<h2>Mezcla</h2>
+
+<label>Volumen total (m³)</label>
+<input id="volumen" type="number" step="0.001">
+
+<label>Tipo de mezcla</label>
+<select id="tipo">
+  <option value="tarrajeo">Tarrajeo 1:5</option>
+  <option value="ladrillo">Asentado ladrillo 1:4</option>
+  <option value="concreto">Concreto 1:2:3</option>
+</select>
+
+<button onclick="calcularMezcla()">Calcular</button>
+
+<div id="resultado"></div>

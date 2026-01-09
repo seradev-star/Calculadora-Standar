@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Asentado de Ladrillo</title>
+
+
+</head>
+<body>
+
+<h2>Asentado de Ladrillo</h2>
+
+<label>Largo del muro (m)</label><br>
+<input type="number" id="largo" step="0.01"><br><br>
+
+<label>Alto del muro (m)</label><br>
+<input type="number" id="alto" step="0.01"><br><br>
+
+<label>Espesor del mortero (cm)</label><br>
+<input type="number" id="espesor" step="0.1"><br><br>
+
+<button onclick="calcularLadrillo()">Calcular</button>
+
+<hr>
+
+<div id="resultado"></div>
+
+<!-- AJUSTA LA RUTA SI TU CARPETA JS ES OTRA -->
+<script src="js/ladrillo.js"></script>
+
+</body>
+</html>
